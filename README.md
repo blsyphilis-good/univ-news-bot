@@ -1,36 +1,36 @@
 # 🎓 대학 주요 뉴스 모니터링
-> **최근 업데이트:** 2026-12-10 19:53:57 (매일 오전 07:53 자동 갱신)  
+> **최근 업데이트:** 2026-12-11 20:49:52 (매일 오전 07:53 자동 갱신)  
 > **수집 대상:** 고려대학교, 연세대학교, 서울대학교
 
-| 대학    | 언론사     | 기사 제목                                         | 발행시각             | 언론사 링크                                                               |
-|:------|:--------|:----------------------------------------------|:-----------------|:---------------------------------------------------------------------|
-| 서울대학교 | 강원일보    | [영상] 강원 바이오, 글로벌 거점으로 도약하려면?…AI·산학연관 협력...    | 2026-12-10 19:48 | https://www.kwnews.co.kr/article/20261210501984                      |
-| 연세대학교 | OSEN    | [사진] 이유진, 알루마 막아줘                             | 2026-12-10 19:47 | http://www.osen.co.kr/article/G1112921884                            |
-| 연세대학교 | OSEN    | [사진] 이유진, 수비 막아줘                              | 2026-12-10 19:47 | http://www.osen.co.kr/article/G1112921883                            |
-| 연세대학교 | OSEN    | [사진] 해먼즈, 거침없는 골밑슛                            | 2026-12-10 19:47 | http://www.osen.co.kr/article/G1112921886                            |
-| 연세대학교 | OSEN    | [사진] 이유진, 엘런슨 알루마 막아줘                         | 2026-12-10 19:47 | http://www.osen.co.kr/article/G1112921885                            |
-| 연세대학교 | OSEN    | [사진] 엘런슨, 넘어지며 패스                             | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921875                            |
-| 연세대학교 | OSEN    | [사진] 엘런슨, 깔끔한 슛                               | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921877                            |
-| 연세대학교 | OSEN    | [사진] 이주영, 깔끔한 3점슛                             | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921879                            |
-| 연세대학교 | 경향신문    | 한준호, 거짓말 논란에 “기억 안난다” 회피하거나 뒤늦게 사실관계 정...     | 2026-12-10 19:43 | https://www.khan.co.kr/article/202612101943001                       |
-| 연세대학교 | OSEN    | [사진] 이주영, 연속 3점슛 포효                           | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921882                            |
-| 연세대학교 | OSEN    | [사진] 이채형, 드가자                                 | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921876                            |
-| 연세대학교 | OSEN    | [사진] 이주영, 짜릿한 연속 3점슛 포효                       | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921880                            |
-| 연세대학교 | OSEN    | [사진] 포효하는 이주영, 연속 3점슛                         | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921881                            |
-| 연세대학교 | OSEN    | [사진] 엘런슨, 깔끔했어                                | 2026-12-10 19:43 | http://www.osen.co.kr/article/G1112921878                            |
-| 연세대학교 | OSEN    | [사진] 해먼즈, 찬스 만들고                              | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921866                            |
-| 연세대학교 | OSEN    | [사진] 해먼즈, 거침없이 밀어 붙여                          | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921868                            |
-| 연세대학교 | OSEN    | [사진] 김민규, 완벽한 덩크슛                             | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921872                            |
-| 연세대학교 | OSEN    | [사진] 이규섭 감독, 빈곳을 찾아                           | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921870                            |
-| 연세대학교 | OSEN    | [사진] 이주영, 3점슛 시도                              | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921865                            |
-| 연세대학교 | OSEN    | [사진] 김민규, 덩크슛 성공                              | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921871                            |
-| 연세대학교 | OSEN    | [공식발표] ‘초대박’ LG 이런 신인을 5R에 뽑았다니, 고교 무대 타율 ... | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921784                            |
-| 연세대학교 | OSEN    | [사진] 라건아, 위풍당당 3점슛                            | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921873                            |
-| 연세대학교 | OSEN    | [사진] 엘런슨, 더블 마크 뚫고 공격                         | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921874                            |
-| 연세대학교 | OSEN    | [사진] 해먼즈, 막을테면 막아봐                            | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921869                            |
-| 연세대학교 | OSEN    | [사진] 해먼즈, 김준일 튕겨내고                            | 2026-12-10 19:42 | http://www.osen.co.kr/article/G1112921867                            |
-| 고려대학교 | 메디컬월드뉴스 | [12월 10일 병원계 이모저모②]고려대의료원, 경북대, 서울대병원, 을지...  | 2026-12-10 19:40 | https://medicalworldnews.co.kr/news/view.php?idx=1510978932          |
-| 연세대학교 | 가톨릭평화방송 | [서울청년음악페스티벌] 이웃 종교 앞에서 울린 WYD 주제가             | 2026-12-10 19:38 | https://news.cpbc.co.kr/article/1177630?division=NAVER               |
-| 연세대학교 | 디스커버리뉴스 | 경기도교육청, 국내외 석학·교육공동체 600여 명 참여 국제포럼 개최        | 2026-12-10 19:34 | https://www.discoverynews.kr/news/articleView.html?idxno=1109401     |
-| 서울대학교 | 경북일보    | [만나GO] 박형룡 "대구·경북 소외론 넘어 비전과 전략으로 승부해야"       | 2026-12-10 19:34 | https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093945       |
-| 연세대학교 | 한국일보    | "앤 카슨은 우리 시대 호메로스" 노벨상 시상식 맞춰 모인 한국 번역가...    | 2026-12-10 19:31 | https://www.hankookilbo.com/news/article/A2026121015580003522?did=NA |
+| 대학    | 언론사           | 기사 제목                                         | 발행시각             | 언론사 링크                                                                                                                                           |
+|:------|:--------------|:----------------------------------------------|:-----------------|:-------------------------------------------------------------------------------------------------------------------------------------------------|
+| 고려대학교 | 포인트데일리        | 고려대 이성환 교수, 2026년도 운당학술대상 수상                  | 2026-12-11 20:48 | https://www.pointdaily.co.kr/news/articleView.html?idxno=329719                                                                                  |
+| 서울대학교 | 대구MBC         | 복합형 돔구장 공모 마감···'강점'에도 TK패싱 걸림돌 우려            | 2026-12-11 20:43 | https://dgmbc.com/NewsArticle/878361                                                                                                             |
+| 서울대학교 | 포항MBC         | 복합형 돔구장 공모 마감··'강점'에도 TK패싱 걸림돌 우려             | 2026-12-11 20:42 | http://www.phmbc.co.kr/www/news/desk_news?idx=205864&mode=view                                                                                   |
+| 고려대학교 | 메디컬월드뉴스       | [12월 11일 병원계 이모저모①]국립암센터, 고려대안암, 서울아산, 전북...  | 2026-12-11 20:40 | https://medicalworldnews.co.kr/news/view.php?idx=1510978954                                                                                      |
+| 고려대학교 | 쿠키뉴스          | 연구조합 중심 산학연 협력·기술사업화 방안 모색                    | 2026-12-11 20:38 | https://www.kukinews.com/article/view/kuk202612110187?mtm_campaign=naver                                                                         |
+| 서울대학교 | 일요서울          | '공간예술' 건축을 보면 도시가 읽힌다                         | 2026-12-11 20:30 | https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526387                                                                                   |
+| 고려대학교 | 중부매일          | "오늘은 대법원장, 내일은 누구인가"…충청권 대학가도 시국선언            | 2026-12-11 20:26 | https://www.jbnews.com/news/articleView.html?idxno=1518182                                                                                       |
+| 서울대학교 | 중부매일          | "오늘은 대법원장, 내일은 누구인가"…충청권 대학가도 시국선언            | 2026-12-11 20:26 | https://www.jbnews.com/news/articleView.html?idxno=1518182                                                                                       |
+| 서울대학교 | 일요서울          | "자극은 넘치는데 무료하다" 권태사회에 던진 '알파 쉽'               | 2026-12-11 20:22 | https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526386                                                                                   |
+| 고려대학교 | INTERFOOTBALL | [단독] 권순형 전북 N팀 감독, 영생고 사령탑 부임...전북 미래 자원 육... | 2026-12-11 20:18 | https://www.interfootball.co.kr/news/articleView.html?idxno=700498                                                                               |
+| 연세대학교 | 투데이코리아        | 조희대 탄핵 파장 대학가 확산···총학생회 성명 잇따라·찬반 대자보...      | 2026-12-11 20:18 | https://www.todaykorea.co.kr/news/articleView.html?idxno=410162                                                                                  |
+| 서울대학교 | 동아일보          | 대학가 ‘曺탄핵 규탄’ 확산…학생회뿐 아니라 개인도 실명 대자보           | 2026-12-11 20:18 | https://www.donga.com/news/Society/article/all/20261211/135184614/1                                                                              |
+| 연세대학교 | 동아일보          | 대학가 ‘曺탄핵 규탄’ 확산…학생회뿐 아니라 개인도 실명 대자보           | 2026-12-11 20:18 | https://www.donga.com/news/Society/article/all/20261211/135184614/1                                                                              |
+| 고려대학교 | 동아일보          | 대학가 ‘曺탄핵 규탄’ 확산…학생회뿐 아니라 개인도 실명 대자보           | 2026-12-11 20:18 | https://www.donga.com/news/Society/article/all/20261211/135184614/1                                                                              |
+| 고려대학교 | 투데이코리아        | 조희대 탄핵 파장 대학가 확산···총학생회 성명 잇따라·찬반 대자보...      | 2026-12-11 20:18 | https://www.todaykorea.co.kr/news/articleView.html?idxno=410162                                                                                  |
+| 고려대학교 | 일요서울          | "기술의 진보 앞에서 인간다운 미래를 묻다"                      | 2026-12-11 20:16 | https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526385                                                                                   |
+| 서울대학교 | 연합뉴스TV        | 수능 성적표 배부…얼굴공개 만점자 "AI 불신 없애고 싶어"             | 2026-12-11 20:16 | http://www.yonhapnewstv.co.kr/news/MYH20261211201506F8Z                                                                                          |
+| 고려대학교 | SBS           | 학생 개개인도 대자보 붙였다…대학가 시국선언 잇따라                  | 2026-12-11 20:15 | https://news.sbs.co.kr/news/endPage.do?news_id=N1008889380&plink=ORI&cooper=NAVER                                                                |
+| 서울대학교 | 데일리굿뉴스        | "AI發 불신 없애고 싶었다"…얼굴 공개한 수능 만점자 박준혁군           | 2026-12-11 20:10 | https://www.goodnews1.com/news/articleView.html?idxno=467370                                                                                     |
+| 고려대학교 | 뉴스핌           | 주요 15개 대학, 대법원장 탄핵소추 규탄…"전국 차원 공동행동 추진"       | 2026-12-11 20:05 | https://www.newspim.com/news/view/20261211001074                                                                                                 |
+| 서울대학교 | 뉴스핌           | 주요 15개 대학, 대법원장 탄핵소추 규탄…"전국 차원 공동행동 추진"       | 2026-12-11 20:05 | https://www.newspim.com/news/view/20261211001074                                                                                                 |
+| 서울대학교 | 티티엘뉴스         | 분양가상한제에 잔금 2년 유예까지…중흥토건, 부산 장안지구 중흥S-클...     | 2026-12-11 20:04 | http://www.ttlnews.com/news/articleView.html?idxno=3171602                                                                                       |
+| 고려대학교 | 아이뉴스24        | '해동기술상' 문혁수 LG이노텍 사장 "부품 넘어 글로벌 솔루션 기업으로...   | 2026-12-11 20:03 | http://www.inews24.com/view/2036659                                                                                                              |
+| 서울대학교 | 아이뉴스24        | '해동기술상' 문혁수 LG이노텍 사장 "부품 넘어 글로벌 솔루션 기업으로...   | 2026-12-11 20:03 | http://www.inews24.com/view/2036659                                                                                                              |
+| 고려대학교 | 의약뉴스          | 서미화 의원ㆍ장인수 교수, 2026 한의혜민대상 공동 수상 外            | 2026-12-11 20:02 | http://www.newsmp.com/news/articleView.html?idxno=259866                                                                                         |
+| 연세대학교 | 의약뉴스          | 서미화 의원ㆍ장인수 교수, 2026 한의혜민대상 공동 수상 外            | 2026-12-11 20:02 | http://www.newsmp.com/news/articleView.html?idxno=259866                                                                                         |
+| 서울대학교 | 오마이뉴스         | 익숙한 '지방소멸 이야기' 너머 주목할 만한 변화                   | 2026-12-11 20:01 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293672&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news |
+| 연세대학교 | 대전일보          | 대법원장 탄핵소추안 가결에 대학가 잇단 시국선언                    | 2026-12-11 19:58 | https://www.daejonilbo.com/news/articleView.html?idxno=2320127                                                                                   |
+| 고려대학교 | 대전일보          | 대법원장 탄핵소추안 가결에 대학가 잇단 시국선언                    | 2026-12-11 19:58 | https://www.daejonilbo.com/news/articleView.html?idxno=2320127                                                                                   |
+| 고려대학교 | 문화일보          | 대학가 잇단 시국선언…진중권 “독재 시절, 민주당과 함께했던 대학생...      | 2026-12-11 19:50 | https://www.munhwa.com/article/11638138?ref=naver                                                                                                |
