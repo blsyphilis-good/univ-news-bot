@@ -1,36 +1,36 @@
 # 🎓 대학 주요 뉴스 모니터링
-> **최근 업데이트:** 2026-12-13 18:49:50 (매일 오전 07:53 자동 갱신)  
+> **최근 업데이트:** 2026-12-14 19:17:49 (매일 오전 07:53 자동 갱신)  
 > **수집 대상:** 고려대학교, 연세대학교, 서울대학교
 
-| 대학    | 언론사     | 기사 제목                                        | 발행시각             | 언론사 링크                                                                                                                                                                      |
-|:------|:--------|:---------------------------------------------|:-----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 서울대학교 | 매일경제    | “나의 평생 스승님”...이하늬, 가야금 명인 母 훈장 수훈에 감격        | 2026-12-13 18:47 | https://www.mk.co.kr/article/12233097                                                                                                                                       |
-| 연세대학교 | 아시아엔    | [대학가 시국선언] 연세대 중앙운영위 “양심은 바람의 방향을 묻지 않...    | 2026-12-13 18:46 | http://kor.theasian.asia/archives/425306                                                                                                                                    |
-| 연세대학교 | 스포탈코리아  | 프로 향한 연세대 3인방, 연일 맹활약, 고찬유까지 폭발...고민 깊어지는... | 2026-12-13 18:45 | https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780620                                                                                                |
-| 고려대학교 | 이데일리    | "삼권분립 무너뜨리지 마라"…다시 나선 대학생들                   | 2026-12-13 18:44 | https://www.edaily.co.kr/News/Read?newsId=01826966645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article |
-| 서울대학교 | 이데일리    | "삼권분립 무너뜨리지 마라"…다시 나선 대학생들                   | 2026-12-13 18:44 | https://www.edaily.co.kr/News/Read?newsId=01826966645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article |
-| 서울대학교 | 이데일리    | 사흘새 205개 대학 중 105곳…'조희대 탄핵'에 시국선언 들불         | 2026-12-13 18:42 | https://www.edaily.co.kr/News/Read?newsId=01823686645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article |
-| 고려대학교 | 이데일리    | 사흘새 205개 대학 중 105곳…'조희대 탄핵'에 시국선언 들불         | 2026-12-13 18:42 | https://www.edaily.co.kr/News/Read?newsId=01823686645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article |
-| 서울대학교 | 한겨레     | 공론화를 공론화하라 [윤지로의 인류세 관찰기]                    | 2026-12-13 18:42 | https://www.hani.co.kr/arti/opinion/column/1291809.html                                                                                                                     |
-| 서울대학교 | 파이낸셜뉴스  | [C리즈]"60개국 사로잡은 기술력… 휴대용 초음파로 K뷰티 노크"        | 2026-12-13 18:41 | https://www.fnnews.com/news/202612131839482612                                                                                                                              |
-| 서울대학교 | 매일신문    | 전국 대학가 '조희대 탄핵' 우려 확산…사법부 독립·삼권분립 수호 목...    | 2026-12-13 18:40 | https://www.imaeil.com/page/view/2026121119575571903                                                                                                                        |
-| 서울대학교 | KJDAILY | 수능 만점 광주 문성고 박준혁군 “사람들 삶에 공감하고 도움 주는 의...    | 2026-12-13 18:38 | http://www.kjdaily.com/article.php?aid=1797154546695315033                                                                                                                  |
-| 고려대학교 | 내일신문    | 국민대, 인공지능 기반 반도체 암호 공격 대응 기술 개발              | 2026-12-13 18:36 | https://www.naeil.com/news/read/612195?ref=naver                                                                                                                            |
-| 서울대학교 | 채널A     | 서울대 총학도 시국선언…“민주주의 위협 좌시 않겠다”                | 2026-12-13 18:34 | https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564299                                                                                               |
-| 고려대학교 | 매일신문    | 대구경북 의예과 정시 합격선 401점…서울대 의대는 412점            | 2026-12-13 18:33 | https://www.imaeil.com/page/view/2026121114573908216                                                                                                                        |
-| 서울대학교 | 매일신문    | 대구경북 의예과 정시 합격선 401점…서울대 의대는 412점            | 2026-12-13 18:33 | https://www.imaeil.com/page/view/2026121114573908216                                                                                                                        |
-| 연세대학교 | 매일신문    | 대구경북 의예과 정시 합격선 401점…서울대 의대는 412점            | 2026-12-13 18:33 | https://www.imaeil.com/page/view/2026121114573908216                                                                                                                        |
-| 서울대학교 | 시사저널    | 109개 대학서 시국선언…거세지는 '조희대 탄핵' 후폭풍              | 2026-12-13 18:32 | https://www.sisajournal.com/news/articleView.html?idxno=397378                                                                                                              |
-| 서울대학교 | 텐아시아    | 옥자연, 서울대 출신 배우의 반전 욕심…성범죄 수사관 다음엔 "시트콤...    | 2026-12-13 18:30 | https://www.tenasia.co.kr/article/2026121027544                                                                                                                             |
-| 연세대학교 | 매일신문    | [대법원장 탄핵 소추] 曺탄핵 혼란 수습, 헌재에 달렸다              | 2026-12-13 18:29 | https://www.imaeil.com/page/view/2026121119350648956                                                                                                                        |
-| 고려대학교 | 매일신문    | [대법원장 탄핵 소추] 曺탄핵 혼란 수습, 헌재에 달렸다              | 2026-12-13 18:29 | https://www.imaeil.com/page/view/2026121119350648956                                                                                                                        |
-| 고려대학교 | 세계일보    | ‘조희대 탄핵’ 후폭풍… 대학가 시국선언 확산                    | 2026-12-13 18:27 | https://www.segye.com/newsView/20261213508369?OutUrl=naver                                                                                                                  |
-| 서울대학교 | 세계일보    | ‘조희대 탄핵’ 후폭풍… 대학가 시국선언 확산                    | 2026-12-13 18:27 | https://www.segye.com/newsView/20261213508369?OutUrl=naver                                                                                                                  |
-| 고려대학교 | 세계일보    | 캠퍼스에 붙은 탄핵 규탄 대자보                            | 2026-12-13 18:27 | https://www.segye.com/newsView/20261213508370?OutUrl=naver                                                                                                                  |
-| 고려대학교 | 세계일보    | 헌정질서 혼란에 분노… 2년전 계엄 규탄 대학생, 이번엔 ‘반탄’ [대...   | 2026-12-13 18:26 | https://www.segye.com/newsView/20261213508274?OutUrl=naver                                                                                                                  |
-| 서울대학교 | 세계일보    | 헌정질서 혼란에 분노… 2년전 계엄 규탄 대학생, 이번엔 ‘반탄’ [대...   | 2026-12-13 18:26 | https://www.segye.com/newsView/20261213508274?OutUrl=naver                                                                                                                  |
-| 연세대학교 | 세계일보    | 헌정질서 혼란에 분노… 2년전 계엄 규탄 대학생, 이번엔 ‘반탄’ [대...   | 2026-12-13 18:26 | https://www.segye.com/newsView/20261213508274?OutUrl=naver                                                                                                                  |
-| 고려대학교 | 남도일보    | 계엄 반대 앞장섰던 전남광주서 '曺 탄핵' 규탄 확산                | 2026-12-13 18:24 | https://www.namdonews.com/news/articleView.html?idxno=932196                                                                                                                |
-| 서울대학교 | HDHY    | 서경대 환경생태융합연구소 "현상 말고 바닷속 작동 원리 본다"           | 2026-12-13 18:24 | https://www.hdhy.co.kr/news/articleView.html?idxno=35867                                                                                                                    |
-| 서울대학교 | 남도일보    | 계엄 반대 앞장섰던 전남광주서 '曺 탄핵' 규탄 확산                | 2026-12-13 18:24 | https://www.namdonews.com/news/articleView.html?idxno=932196                                                                                                                |
-| 연세대학교 | 남도일보    | 계엄 반대 앞장섰던 전남광주서 '曺 탄핵' 규탄 확산                | 2026-12-13 18:24 | https://www.namdonews.com/news/articleView.html?idxno=932196                                                                                                                |
+| 대학    | 언론사      | 기사 제목                                           | 발행시각             | 언론사 링크                                                                |
+|:------|:---------|:------------------------------------------------|:-----------------|:----------------------------------------------------------------------|
+| 고려대학교 | MBC      | 고려대 '조희대 탄핵' 찬반 대자보 훼손에 경찰 고발 잇따라               | 2026-12-14 19:15 | https://imnews.imbc.com/news/2026/society/article/10000472_36918.html |
+| 서울대학교 | 매일신문     | "이종석 전 헌재소장은 尹 절친" vs "김상환 현 소장은 여당 의원 친동생...   | 2026-12-14 19:14 | https://www.imaeil.com/page/view/2026121419102730327                  |
+| 고려대학교 | 코리아리포트   | 현대해상 이석현 대표이사·정경선 CSO 사장 승진                     | 2026-12-14 19:14 | https://www.koreareport.co.kr/news/articleView.html?idxno=55914       |
+| 고려대학교 | 에너지플랫폼뉴스 | 석유·가스 넘어 전력·핵심광물 아우르는 에너지안보 전략 모색               | 2026-12-14 19:14 | http://www.e-platform.net/news/articleView.html?idxno=107887          |
+| 서울대학교 | 서울경제     | 법학교수도 “사법권 독립 침해 반대”…중고교까지 시국선언 확산              | 2026-12-14 19:12 | https://www.sedaily.com/article/20126603?ref=naver                    |
+| 고려대학교 | 경남도민일보   | 박정진 경남대 특임부총장, '서정시학' 신인상 당선                    | 2026-12-14 19:12 | https://www.idomin.com/news/articleView.html?idxno=2022212            |
+| 고려대학교 | 더퍼스트미디어  | 고려대 환경의학연구소, 우즈베키스탄 카라칼팍스탄 의대와 환경보건 공...        | 2026-12-14 19:12 | http://www.thefirstmedia.net/news/articleView.html?idxno=216414       |
+| 서울대학교 | 조세일보     | 조희대 탄핵심판 29일 첫 준비기일…대리인에 이종석 前헌재소장              | 2026-12-14 19:11 | http://www.joseilbo.com/news/news_read.php?uid=581791&class=32&grp=   |
+| 서울대학교 | 시사포커스    | [이슈] 국힘, 국회 일정 전면 보이콧…장외투쟁·범국민 서명운동 돌입          | 2026-12-14 19:10 | http://www.sisafocus.co.kr/news/articleView.html?idxno=368967         |
+| 서울대학교 | MBN      | "내란 동조" vs "법치주의 붕괴"…갈라진 서울대                    | 2026-12-14 19:09 | http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236362      |
+| 서울대학교 | MBN      | 조희대, 탄핵 심판 대리인에 경북고 후배 이종석 전 헌재소장 등 4명 선...     | 2026-12-14 19:07 | http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236310      |
+| 고려대학교 | 국민일보     | 경찰, 리트 만점자 2024년 수능 시험지 확보                      | 2026-12-14 19:06 | https://www.kmib.co.kr/article/20261214501715                         |
+| 서울대학교 | 경남신문     | 수소 연료 가스터빈용 코팅 기술 국산화 속도                        | 2026-12-14 19:04 | https://www.knnews.co.kr/news/articleView.php?idxno=1557465           |
+| 서울대학교 | IT비즈뉴스   | 국민 누구나 AI 쓰는 시대 열렸다…SKT‧KT‧카카오, '모두의 AI' 서비스... | 2026-12-14 19:04 | https://www.it-b.co.kr/news/articleView.html?idxno=91124              |
+| 서울대학교 | 파이낸셜뉴스   | 警, ‘리트냥이’ 이진우 고대입학 수능시험지 확보                     | 2026-12-14 19:03 | https://www.fnnews.com/news/202612141902194608                        |
+| 고려대학교 | 파이낸셜뉴스   | 警, ‘리트냥이’ 이진우 고대입학 수능시험지 확보                     | 2026-12-14 19:03 | https://www.fnnews.com/news/202612141902194608                        |
+| 고려대학교 | 아시아경제    | 고려대 '조희대 탄핵 반대' 대자보 훼손에 경찰 고발 잇따라               | 2026-12-14 19:02 | https://view.asiae.co.kr/article/2026121418544391469                  |
+| 서울대학교 | 경향신문     | 헌재, 29일 조희대 탄핵 변론준비기일…조희대는 전직 헌재소장·재판관...       | 2026-12-14 19:02 | https://www.khan.co.kr/article/202612141902001                        |
+| 서울대학교 | 국민일보     | 헌재, ‘조희대 탄핵심판’ 본격 심리 돌입… 29일 첫 변론기일             | 2026-12-14 19:01 | https://www.kmib.co.kr/article/20261214501733                         |
+| 고려대학교 | 한국경제     | 대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산                    | 2026-12-14 19:00 | https://www.hankyung.com/article/2026121494717                        |
+| 서울대학교 | 하이닥      | "위암 유발 헬리코박터균, 암 발병 후에도 말썽"… 면역 항암제 효과 떨...     | 2026-12-14 19:00 | https://news.hidoc.co.kr/news/articleView.html?idxno=71416            |
+| 서울대학교 | 한국경제     | 대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산                    | 2026-12-14 19:00 | https://www.hankyung.com/article/2026121494717                        |
+| 연세대학교 | 한국경제     | 대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산                    | 2026-12-14 19:00 | https://www.hankyung.com/article/2026121494717                        |
+| 서울대학교 | 국민일보     | 카이스트 88%도 “총학 대응해야”… 일부 대학가 찬반 갈등 확산 조짐         | 2026-12-14 18:59 | https://www.kmib.co.kr/article/20261214501723                         |
+| 고려대학교 | 국민일보     | 카이스트 88%도 “총학 대응해야”… 일부 대학가 찬반 갈등 확산 조짐         | 2026-12-14 18:59 | https://www.kmib.co.kr/article/20261214501723                         |
+| 고려대학교 | SIDAE    | 힘든 일은 기계, 섬세한 일은 사람…'상생 분업' 서둘러야                | 2026-12-14 18:58 | https://www.sidae.com/article/2026120914270993969                     |
+| 서울대학교 | 비즈월드     | 코스맥스, 로레알과 천연 신소재 'Sweat-X'로 안티에이징 혁신한다…"공...   | 2026-12-14 18:56 | http://www.bizwnews.com/news/articleView.html?idxno=155038            |
+| 서울대학교 | 헬로디디     | 산학연관 우주수송 역량 모은다···17일 대전서 첫 컨퍼런스               | 2026-12-14 18:54 | http://www.hellodd.com/news/articleView.html?idxno=114227             |
+| 서울대학교 | 전북도민일보   | 전봉준 성장터 정읍 ‘황새마을’의 정확한 위치 비정한다                  | 2026-12-14 18:52 | https://sjbnews.com/news/news.php?number=895318                       |
+| 서울대학교 | 현대불교신문   | '분단 고(苦)' 해소 위한 통일교육교재 발간                       | 2026-12-14 18:52 | https://www.hyunbulnews.com/news/articleView.html?idxno=506916        |
