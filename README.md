@@ -1,36 +1,36 @@
 # 🎓 대학 주요 뉴스 모니터링
-> **최근 업데이트:** 2026-12-14 19:17:49 (매일 오전 07:53 자동 갱신)  
+> **최근 업데이트:** 2026-12-16 01:17:35 (매일 오전 07:53 자동 갱신)  
 > **수집 대상:** 고려대학교, 연세대학교, 서울대학교
 
-| 대학    | 언론사      | 기사 제목                                           | 발행시각             | 언론사 링크                                                                |
-|:------|:---------|:------------------------------------------------|:-----------------|:----------------------------------------------------------------------|
-| 고려대학교 | MBC      | 고려대 '조희대 탄핵' 찬반 대자보 훼손에 경찰 고발 잇따라               | 2026-12-14 19:15 | https://imnews.imbc.com/news/2026/society/article/10000472_36918.html |
-| 서울대학교 | 매일신문     | "이종석 전 헌재소장은 尹 절친" vs "김상환 현 소장은 여당 의원 친동생...   | 2026-12-14 19:14 | https://www.imaeil.com/page/view/2026121419102730327                  |
-| 고려대학교 | 코리아리포트   | 현대해상 이석현 대표이사·정경선 CSO 사장 승진                     | 2026-12-14 19:14 | https://www.koreareport.co.kr/news/articleView.html?idxno=55914       |
-| 고려대학교 | 에너지플랫폼뉴스 | 석유·가스 넘어 전력·핵심광물 아우르는 에너지안보 전략 모색               | 2026-12-14 19:14 | http://www.e-platform.net/news/articleView.html?idxno=107887          |
-| 서울대학교 | 서울경제     | 법학교수도 “사법권 독립 침해 반대”…중고교까지 시국선언 확산              | 2026-12-14 19:12 | https://www.sedaily.com/article/20126603?ref=naver                    |
-| 고려대학교 | 경남도민일보   | 박정진 경남대 특임부총장, '서정시학' 신인상 당선                    | 2026-12-14 19:12 | https://www.idomin.com/news/articleView.html?idxno=2022212            |
-| 고려대학교 | 더퍼스트미디어  | 고려대 환경의학연구소, 우즈베키스탄 카라칼팍스탄 의대와 환경보건 공...        | 2026-12-14 19:12 | http://www.thefirstmedia.net/news/articleView.html?idxno=216414       |
-| 서울대학교 | 조세일보     | 조희대 탄핵심판 29일 첫 준비기일…대리인에 이종석 前헌재소장              | 2026-12-14 19:11 | http://www.joseilbo.com/news/news_read.php?uid=581791&class=32&grp=   |
-| 서울대학교 | 시사포커스    | [이슈] 국힘, 국회 일정 전면 보이콧…장외투쟁·범국민 서명운동 돌입          | 2026-12-14 19:10 | http://www.sisafocus.co.kr/news/articleView.html?idxno=368967         |
-| 서울대학교 | MBN      | "내란 동조" vs "법치주의 붕괴"…갈라진 서울대                    | 2026-12-14 19:09 | http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236362      |
-| 서울대학교 | MBN      | 조희대, 탄핵 심판 대리인에 경북고 후배 이종석 전 헌재소장 등 4명 선...     | 2026-12-14 19:07 | http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236310      |
-| 고려대학교 | 국민일보     | 경찰, 리트 만점자 2024년 수능 시험지 확보                      | 2026-12-14 19:06 | https://www.kmib.co.kr/article/20261214501715                         |
-| 서울대학교 | 경남신문     | 수소 연료 가스터빈용 코팅 기술 국산화 속도                        | 2026-12-14 19:04 | https://www.knnews.co.kr/news/articleView.php?idxno=1557465           |
-| 서울대학교 | IT비즈뉴스   | 국민 누구나 AI 쓰는 시대 열렸다…SKT‧KT‧카카오, '모두의 AI' 서비스... | 2026-12-14 19:04 | https://www.it-b.co.kr/news/articleView.html?idxno=91124              |
-| 서울대학교 | 파이낸셜뉴스   | 警, ‘리트냥이’ 이진우 고대입학 수능시험지 확보                     | 2026-12-14 19:03 | https://www.fnnews.com/news/202612141902194608                        |
-| 고려대학교 | 파이낸셜뉴스   | 警, ‘리트냥이’ 이진우 고대입학 수능시험지 확보                     | 2026-12-14 19:03 | https://www.fnnews.com/news/202612141902194608                        |
-| 고려대학교 | 아시아경제    | 고려대 '조희대 탄핵 반대' 대자보 훼손에 경찰 고발 잇따라               | 2026-12-14 19:02 | https://view.asiae.co.kr/article/2026121418544391469                  |
-| 서울대학교 | 경향신문     | 헌재, 29일 조희대 탄핵 변론준비기일…조희대는 전직 헌재소장·재판관...       | 2026-12-14 19:02 | https://www.khan.co.kr/article/202612141902001                        |
-| 서울대학교 | 국민일보     | 헌재, ‘조희대 탄핵심판’ 본격 심리 돌입… 29일 첫 변론기일             | 2026-12-14 19:01 | https://www.kmib.co.kr/article/20261214501733                         |
-| 고려대학교 | 한국경제     | 대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산                    | 2026-12-14 19:00 | https://www.hankyung.com/article/2026121494717                        |
-| 서울대학교 | 하이닥      | "위암 유발 헬리코박터균, 암 발병 후에도 말썽"… 면역 항암제 효과 떨...     | 2026-12-14 19:00 | https://news.hidoc.co.kr/news/articleView.html?idxno=71416            |
-| 서울대학교 | 한국경제     | 대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산                    | 2026-12-14 19:00 | https://www.hankyung.com/article/2026121494717                        |
-| 연세대학교 | 한국경제     | 대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산                    | 2026-12-14 19:00 | https://www.hankyung.com/article/2026121494717                        |
-| 서울대학교 | 국민일보     | 카이스트 88%도 “총학 대응해야”… 일부 대학가 찬반 갈등 확산 조짐         | 2026-12-14 18:59 | https://www.kmib.co.kr/article/20261214501723                         |
-| 고려대학교 | 국민일보     | 카이스트 88%도 “총학 대응해야”… 일부 대학가 찬반 갈등 확산 조짐         | 2026-12-14 18:59 | https://www.kmib.co.kr/article/20261214501723                         |
-| 고려대학교 | SIDAE    | 힘든 일은 기계, 섬세한 일은 사람…'상생 분업' 서둘러야                | 2026-12-14 18:58 | https://www.sidae.com/article/2026120914270993969                     |
-| 서울대학교 | 비즈월드     | 코스맥스, 로레알과 천연 신소재 'Sweat-X'로 안티에이징 혁신한다…"공...   | 2026-12-14 18:56 | http://www.bizwnews.com/news/articleView.html?idxno=155038            |
-| 서울대학교 | 헬로디디     | 산학연관 우주수송 역량 모은다···17일 대전서 첫 컨퍼런스               | 2026-12-14 18:54 | http://www.hellodd.com/news/articleView.html?idxno=114227             |
-| 서울대학교 | 전북도민일보   | 전봉준 성장터 정읍 ‘황새마을’의 정확한 위치 비정한다                  | 2026-12-14 18:52 | https://sjbnews.com/news/news.php?number=895318                       |
-| 서울대학교 | 현대불교신문   | '분단 고(苦)' 해소 위한 통일교육교재 발간                       | 2026-12-14 18:52 | https://www.hyunbulnews.com/news/articleView.html?idxno=506916        |
+| 대학    | 언론사       | 기사 제목                                              | 발행시각             | 언론사 링크                                                                                                                                                  |
+|:------|:----------|:---------------------------------------------------|:-----------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 연세대학교 | 조선일보      | 진영고 김건 ‘이영민 타격상’...프로 신인 최대어 하현승은 우수선수...          | 2026-12-16 01:16 | https://www.chosun.com/sports/baseball/2026/12/16/2Y3UH2PN5VBB3AJRBT4DE2GLSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news              |
+| 고려대학교 | MBC       | 거리로 나온 총학생회‥찬반 맞불 기자회견도                            | 2026-12-16 01:15 | https://imnews.imbc.com/replay/2026/nw2500/article/10000835_36989.html                                                                                  |
+| 연세대학교 | MBC       | 거리로 나온 총학생회‥찬반 맞불 기자회견도                            | 2026-12-16 01:15 | https://imnews.imbc.com/replay/2026/nw2500/article/10000835_36989.html                                                                                  |
+| 서울대학교 | MBC       | 거리로 나온 총학생회‥찬반 맞불 기자회견도                            | 2026-12-16 01:15 | https://imnews.imbc.com/replay/2026/nw2500/article/10000835_36989.html                                                                                  |
+| 연세대학교 | 스타뉴스      | '한화 조동욱도 깜짝 전화' 2번 미지명→LG 3R 인생 역전에 김동주 마침...      | 2026-12-16 01:11 | https://www.starnewskorea.com/sports/2026/12/16/2026121516260330413                                                                                     |
+| 고려대학교 | 서울신문      | 역대 파면 3건 전원일치… 위법 인정해도 중대성 판단 갈렸다                  | 2026-12-16 01:10 | https://www.seoul.co.kr/news/society/law/2026/12/16/20261216004006?wlog_tag3=naver                                                                      |
+| 고려대학교 | KBS       | 국민의힘, ‘조희대 탄핵 반대’ 보고대회·피켓시위 이어가…여론전 총...           | 2026-12-16 01:00 | https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739829&ref=A                                                                                           |
+| 서울대학교 | 아시아경제     | 피부에 붙여 근육 단단함 측정…1㎝ 웨어러블 로봇 센서 개발[과학을읽...          | 2026-12-16 01:00 | https://view.asiae.co.kr/article/2026121515154552669                                                                                                    |
+| 고려대학교 | 조선일보      | 2030 ‘조용한 분노’ 끓어오르다                                | 2026-12-16 00:56 | https://www.chosun.com/national/national_general/2026/12/16/IFBRQZLOFFCAHJGT5F6JOEUXZM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news    |
+| 서울대학교 | 조선일보      | ‘탄핵 찬성’ 서울대 회견… 15학번 좌파단체 활동가·79학번 졸업생이...         | 2026-12-16 00:53 | https://www.chosun.com/national/national_general/2026/12/16/ETEFSCPGYFBNDCNQSQZFCRGPXM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news    |
+| 고려대학교 | 충청뉴스      | 세종시, 348억 규모 앵커사업·행복청 원팀 가동 자족경제 승부수               | 2026-12-16 00:52 | http://www.ccnnews.co.kr/news/articleView.html?idxno=419541                                                                                             |
+| 연세대학교 | 조선일보      | 임명돼도 논란 계속… 친명조차 “이해 안돼” 공무원노조 “신뢰 추락...           | 2026-12-16 00:50 | https://www.chosun.com/politics/politics_general/2026/12/16/MFVXLPR53VESBM3XY4IH7C7XJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news    |
+| 연세대학교 | 전남일보      | 투타겸업 하현승, 야구소프트볼인의 밤 고교 우수선수상                      | 2026-12-16 00:47 | https://www.jnilbo.com/news/articleView.html?idxno=90000093854                                                                                          |
+| 서울대학교 | 조선일보      | ‘韓 인터넷 개척자’ 전길남 등 6명 대한민국 과학기술 유공자 지정              | 2026-12-16 00:43 | https://www.chosun.com/economy/science/2026/12/16/RA5R4LNTP5GXHKIQWW7DGLTJ34/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news              |
+| 연세대학교 | 조선일보      | “우당탕탕 수도 생활 60년… 헛다리 짚었어도 괜찮아요!”                   | 2026-12-16 00:42 | https://www.chosun.com/culture-life/relion-academia/2026/12/16/ZQNSIDPCCRGGPD6QLF4UF336FM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news |
+| 서울대학교 | 조선일보      | “GTX-D 실현성 가장 높아”… 개통 땐 부천~강남 18분                  | 2026-12-16 00:38 | https://www.chosun.com/economy/2026/12/16/ZJQGFTQ6DRH2BMB4MVAPDK3NOI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news                      |
+| 연세대학교 | 국민일보      | [특파원 코너] 밴스에게 있고, 한준호에게 없는 것                       | 2026-12-16 00:35 | https://www.kmib.co.kr/article/20261215501891                                                                                                           |
+| 서울대학교 | 국민일보      | [여의춘추] 두 김용범                                       | 2026-12-16 00:34 | https://www.kmib.co.kr/article/20261215501889                                                                                                           |
+| 서울대학교 | SBS       | '탄핵 비판' 대학생 거리로…일부선 '지지' 시위                        | 2026-12-16 00:33 | https://news.sbs.co.kr/news/endPage.do?news_id=N1008894661&plink=ORI&cooper=NAVER                                                                       |
+| 고려대학교 | SBS       | '탄핵 비판' 대학생 거리로…일부선 '지지' 시위                        | 2026-12-16 00:33 | https://news.sbs.co.kr/news/endPage.do?news_id=N1008894661&plink=ORI&cooper=NAVER                                                                       |
+| 고려대학교 | FIELDNEWS | 최현덕 남양주시장, 16개 읍면동 두 차례씩 방문…주민 건의사항 후속 ...         | 2026-12-16 00:20 | http://www.fieldnews.kr/news/articleView.html?idxno=33943                                                                                               |
+| 고려대학교 | 중앙일보      | [중앙시평] 얄타의 유령과 한국의 선택                              | 2026-12-16 00:20 | https://www.joongang.co.kr/article/25487884                                                                                                             |
+| 서울대학교 | 중앙일보      | SK, 미야기현에 반도체 공장 추진…K반도체, 일본 향하는 이유                | 2026-12-16 00:14 | https://www.joongang.co.kr/article/25487881                                                                                                             |
+| 서울대학교 | 중앙일보      | [조민근의 경제를 묻다] “반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나”           | 2026-12-16 00:14 | https://www.joongang.co.kr/article/25487880                                                                                                             |
+| 연세대학교 | 중앙일보      | [정과리의 AI와 함께하는 인문여행] 삶의 환경을 스스로 개척한 한국인...         | 2026-12-16 00:12 | https://www.joongang.co.kr/article/25487878                                                                                                             |
+| 서울대학교 | 중앙일보      | ‘국민지갑 TF’까지 꾸린 여당…국힘 “여론도 돈으로 사려 해”                | 2026-12-16 00:11 | https://www.joongang.co.kr/article/25487877                                                                                                             |
+| 고려대학교 | 강원일보      | 한라대 박준민 교수, 한국국제경영학회 추계학술대회 최우수논문상                 | 2026-12-16 00:09 | https://www.kwnews.co.kr/article/20261215500414                                                                                                         |
+| 연세대학교 | 중앙일보      | [고영경의 마켓 나우] 몸값 뛴 동남아 광물, 한국은 어디에                  | 2026-12-16 00:06 | https://www.joongang.co.kr/article/25487868                                                                                                             |
+| 연세대학교 | 스타뉴스      | 'KIA 출신' 30세 스승 만나 타격 눈떴다, 타율 0.492→이영민 타격상! LG... | 2026-12-16 00:05 | https://www.starnewskorea.com/sports/2026/12/16/2026121516260662180                                                                                     |
+| 고려대학교 | 스포츠조선     | 제이블랙, 수능 공부 한달 만 180점→360점 "친형도 고려대 출신"(동상이...     | 2026-12-16 00:05 | https://www.sportschosun.com/entertainment/2026-12-16/202612150100092290007154                                                                          |
