@@ -1,36 +1,36 @@
 # 🎓 대학 주요 뉴스 모니터링
-> **최근 업데이트:** 2026-12-25 11:48:31 (매일 오전 07:53 자동 갱신)  
+> **최근 업데이트:** 2026-12-26 11:40:47 (매일 오전 07:53 자동 갱신)  
 > **수집 대상:** 고려대학교, 연세대학교, 서울대학교
 
-| 대학    | 언론사     | 기사 제목                                            | 발행시각             | 언론사 링크                                                                                                                                                                      |
-|:------|:--------|:-------------------------------------------------|:-----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 서울대학교 | 스포츠경향   | 이승기, 크리스마스 맞아 어린이병원에 기프트카드 300만원 결제              | 2026-12-25 11:47 | https://sports.khan.co.kr/article/202612251146003?pt=nv                                                                                                                     |
-| 고려대학교 | 오마이뉴스   | 지금의 풍경은 '정치'에 대해 사회가 보내는 경고다                     | 2026-12-25 11:41 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297261&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news                            |
-| 연세대학교 | 오마이뉴스   | 지금의 풍경은 '정치'에 대해 사회가 보내는 경고다                     | 2026-12-25 11:41 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297261&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news                            |
-| 서울대학교 | 오마이뉴스   | 지금의 풍경은 '정치'에 대해 사회가 보내는 경고다                     | 2026-12-25 11:41 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297261&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news                            |
-| 서울대학교 | OSEN    | 신동엽♥선혜윤, 안 먹어도 배부른 서울대 딸·고1 아들..'깔끔' 러브하...      | 2026-12-25 11:39 | http://www.osen.co.kr/article/G1112927632                                                                                                                                   |
-| 서울대학교 | MHN스포츠  | '20억 기부' 이승기, 크리스마스 앞두고 또 선행…"300만 원 일시불" [MH... | 2026-12-25 11:37 | https://mhnse.com/news/articleView.html?idxno=1750885                                                                                                                       |
-| 서울대학교 | 파이낸셜포스트 | 월 2만원 약속 깨져"…이지영 강사 vs 이투스 '인강 중단' 분쟁            | 2026-12-25 11:34 | https://www.financialpost.co.kr/news/articleView.html?idxno=308785                                                                                                          |
-| 서울대학교 | 청년일보    | "병원 짓고, 놀이터 만들고"…게임업계, 사회공헌 영역 다각화               | 2026-12-25 11:32 | https://www.youthdaily.co.kr/news/article.html?no=231433                                                                                                                    |
-| 서울대학교 | 오마이뉴스   | 대법원장 탄핵 반대, '정치를 떠나서' 이야기할 수 없는 이유               | 2026-12-25 11:31 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297240&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news                            |
-| 연세대학교 | 오마이뉴스   | 대법원장 탄핵 반대, '정치를 떠나서' 이야기할 수 없는 이유               | 2026-12-25 11:31 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297240&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news                            |
-| 고려대학교 | MBN     | 학생총회선 '의견 달라도 존중하자'는데…온라인 커뮤니티 "존중 못 해...        | 2026-12-25 11:30 | http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238262                                                                                           |
-| 연세대학교 | MBN     | 학생총회선 '의견 달라도 존중하자'는데…온라인 커뮤니티 "존중 못 해...        | 2026-12-25 11:30 | http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238262                                                                                           |
-| 서울대학교 | 글로벌경제신문 | [인사] 우리금융그룹                                      | 2026-12-25 11:26 | https://www.getnews.co.kr/news/articleView.html?idxno=892009                                                                                                                |
-| 서울대학교 | ㅍㅍㅅㅅ    | '일타강사' 이지영, 이투스에 강의 공급 중단 선언…"교육자의 양심 지...       | 2026-12-25 11:25 | https://www.ppss.kr/news/articleView.html?idxno=328640                                                                                                                      |
-| 고려대학교 | 펜앤드마이크  | 카이스트도 '대법원장 탄핵소추 규탄' 학생총회 연다                     | 2026-12-25 11:24 | https://www.pennmike.com/news/articleView.html?idxno=135318                                                                                                                 |
-| 서울대학교 | 스포츠동아   | 박명수, 백윤학에 도전장?…김용빈 “다 박살 내면 어떡해요” (사당귀...        | 2026-12-25 11:21 | https://sports.donga.com/ent/article/all/20261225/135265797/1                                                                                                               |
-| 서울대학교 | 비건뉴스    | 대학 비교과 이수 기록, 학생 포털·이수증으로 확인                     | 2026-12-25 11:20 | https://www.vegannews.co.kr/news/article.html?no=429898                                                                                                                     |
-| 연세대학교 | 문화일보    | 연세대서 퇴직금 못받은 ‘저주토끼’ 정보라 작가, 2심 일부 승소             | 2026-12-25 11:14 | https://www.munhwa.com/article/11641237?ref=naver                                                                                                                           |
-| 고려대학교 | 한국경제    | "우리도 가만있지 않겠다"…카이스트까지 번진 탄핵 반대 움직임               | 2026-12-25 11:10 | https://www.hankyung.com/article/2026122519957                                                                                                                              |
-| 서울대학교 | 한국경제    | "우리도 가만있지 않겠다"…카이스트까지 번진 탄핵 반대 움직임               | 2026-12-25 11:10 | https://www.hankyung.com/article/2026122519957                                                                                                                              |
-| 연세대학교 | 한국경제    | "우리도 가만있지 않겠다"…카이스트까지 번진 탄핵 반대 움직임               | 2026-12-25 11:10 | https://www.hankyung.com/article/2026122519957                                                                                                                              |
-| 연세대학교 | TV조선    | 연세대, 랜섬웨어 추정 서버 공격…사이버수사대 현장 출동                  | 2026-12-25 11:09 | https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590038.html                                                                                                  |
-| 고려대학교 | 헤럴드뮤즈   | “집회 인파 조작?”·“문구 합성?” 추측난무 ‘시끌’‥최시원, AI 마...      | 2026-12-25 11:06 | https://www.heraldmuse.com/article/10980283?ref=naver                                                                                                                       |
-| 고려대학교 | 이데일리    | 김어준 "대학생 시위 이유 동의 안 돼"…김민석 친형 "반지성 극치"           | 2026-12-25 11:04 | https://www.edaily.co.kr/News/Read?newsId=01498966645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article |
-| 서울대학교 | 마이데일리   | 20억 기부 명패 옆에서 또 터졌다… 이승기, 병원 매점서 개인 카드 꺼내...     | 2026-12-25 11:03 | https://www.mydaily.co.kr/page/view/2026122510551807249                                                                                                                     |
-| 고려대학교 | MHN스포츠  | 먼저 온 산타…김우빈→대성→최강창민, 크리스마스 앞서 따뜻한 선물 ...         | 2026-12-25 11:01 | https://mhnse.com/news/articleView.html?idxno=1750016                                                                                                                       |
-| 연세대학교 | bnt뉴스   | 크래비티 형준, 산타 변신해 나홀로 스타쉽 꾸미기 도전                   | 2026-12-25 11:00 | https://www.bntnews.co.kr/article/view/bnt202612250131                                                                                                                      |
-| 연세대학교 | 한겨레     | 극지연구소 “화산 분출이 북반구 한랭기 앞당겼을 가능성 있어”               | 2026-12-25 11:00 | https://www.hani.co.kr/arti/area/yeongnam/1293663.html                                                                                                                      |
-| 서울대학교 | 데일리한국   | [박준영의 靑春노트] 李가 강조한 국민주권…민주당이 잊은 두 글자             | 2026-12-25 11:00 | https://daily.hankooki.com/news/articleView.html?idxno=1438955                                                                                                              |
-| 서울대학교 | IT비즈뉴스  | NH농협금융지주 차기 회장에 이세훈 금감원 수석부원장 내정                 | 2026-12-25 11:00 | https://www.itbiznews.com/news/articleView.html?idxno=235769                                                                                                                |
+| 대학    | 언론사      | 기사 제목                                       | 발행시각             | 언론사 링크                                                                     |
+|:------|:---------|:--------------------------------------------|:-----------------|:---------------------------------------------------------------------------|
+| 고려대학교 | 한국일보     | 동국대, 오늘 저녁 한파 속 학생총회… 연말 '조희대 탄핵 규탄' 릴레이    | 2026-12-26 11:32 | https://www.hankookilbo.com/news/article/A2026122609060004324?did=NA       |
+| 고려대학교 | 스포츠경향    | 항암치료 중 연말 모임, 어디까지 괜찮을까                     | 2026-12-26 11:27 | https://sports.khan.co.kr/article/202612261126003?pt=nv                    |
+| 서울대학교 | 주간조선     | 황현필 "대학생들, 나쁜 어른들에게 이용당하지 않았으면"             | 2026-12-26 11:25 | https://weekly.chosun.com/news/articleView.html?idxno=61111                |
+| 고려대학교 | 브레이크뉴스   | 팔면초가(八面楚歌), 이재명 정부는 살아날 수 있을까?              | 2026-12-26 11:24 | http://www.breaknews.com/1264190                                           |
+| 고려대학교 | ABC뉴스    | [이 책] 빠리 미술관 산책                             | 2026-12-26 11:24 | https://www.abcn.kr/news/articleView.html?idxno=96009                      |
+| 연세대학교 | 브레이크뉴스   | 팔면초가(八面楚歌), 이재명 정부는 살아날 수 있을까?              | 2026-12-26 11:24 | http://www.breaknews.com/1264190                                           |
+| 서울대학교 | 브레이크뉴스   | 팔면초가(八面楚歌), 이재명 정부는 살아날 수 있을까?              | 2026-12-26 11:24 | http://www.breaknews.com/1264190                                           |
+| 고려대학교 | 파이낸셜뉴스   | 대학가 '曺 탄핵 규탄' 확산…성탄절 연휴 뒤에도 계속 [초유의 대법원...  | 2026-12-26 11:23 | https://www.fnnews.com/news/202612261105187990                             |
+| 연세대학교 | 파이낸셜뉴스   | 대학가 '曺 탄핵 규탄' 확산…성탄절 연휴 뒤에도 계속 [초유의 대법원...  | 2026-12-26 11:23 | https://www.fnnews.com/news/202612261105187990                             |
+| 서울대학교 | 파이낸셜뉴스   | 대학가 '曺 탄핵 규탄' 확산…성탄절 연휴 뒤에도 계속 [초유의 대법원...  | 2026-12-26 11:23 | https://www.fnnews.com/news/202612261105187990                             |
+| 연세대학교 | 치과신문     | [인터뷰] 신흥연송학술재단 김형준 이사(연세치대 교수)              | 2026-12-26 11:12 | https://www.dentalnews.or.kr/news/article.html?no=49167                    |
+| 연세대학교 | 마이데일리    | [공식] 크래비티, 한 명도 안 떠났다…9명 전원 스타쉽 재계약         | 2026-12-26 11:10 | https://www.mydaily.co.kr/page/view/2026122610514446932                    |
+| 고려대학교 | 문화일보     | [속보]졸업생들로 번지는 “대법원장 탄핵 규탄”…고대·이대 이어 연...    | 2026-12-26 11:07 | https://www.munhwa.com/article/11641333?ref=naver                          |
+| 연세대학교 | 문화일보     | [속보]졸업생들로 번지는 “대법원장 탄핵 규탄”…고대·이대 이어 연...    | 2026-12-26 11:07 | https://www.munhwa.com/article/11641333?ref=naver                          |
+| 서울대학교 | 이슈앤비즈    | [인사] 우리금융그룹                                 | 2026-12-26 11:04 | http://www.issuenbiz.com/news/articleView.html?idxno=83027                 |
+| 서울대학교 | EDUPRESS | [대입 정시 이야기 2] 점수에 맞춘 대학, 아이는 4년을 버틸 수 있을까   | 2026-12-26 11:02 | https://www.edupress.kr/news/articleView.html?idxno=30788                  |
+| 서울대학교 | 동아일보     | 김 대리는 왜 “일 다 했다”고 말하지 않나… AI 시대 일터의 속사정[... | 2026-12-26 11:01 | https://www.donga.com/news/It/article/all/20261225/135256538/1             |
+| 고려대학교 | 서울경제     | 지역, 남녀, 학교… 대학생 주도 단체행동서 사라진 세 가지           | 2026-12-26 11:01 | https://www.sedaily.com/article/20131105?ref=naver                         |
+| 고려대학교 | 헤럴드경제    | “AI에 물었다, 오늘 뭐 먹지?”…20대 72%·70대는?           | 2026-12-26 11:01 | https://biz.heraldcorp.com/article/10980458?ref=naver                      |
+| 서울대학교 | 파이낸셜투데이  | [인사] 우리금융지주·우리은행                            | 2026-12-26 11:00 | http://www.ftoday.co.kr/news/articleView.html?idxno=372910                 |
+| 고려대학교 | 에너지경제    | [김병헌의 체인지] 탄핵에도 엄정한 저울이 필요하다                | 2026-12-26 11:00 | https://www.ekn.kr/web/view.php?key=20261224027099082                      |
+| 연세대학교 | 중도일보     | "어르신 교통안전 지식은 높이고, 위험 상황에서의 운전은 줄이고"        | 2026-12-26 11:00 | https://www.joongdo.co.kr/web/view.php?key=20261227010008790               |
+| 연세대학교 | TV조선     | 동국대 강추위에도 "대법원장 탄핵 규탄" 학생총회…                | 2026-12-26 10:58 | https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690032.html |
+| 서울대학교 | TV조선     | 동국대 강추위에도 "대법원장 탄핵 규탄" 학생총회…                | 2026-12-26 10:58 | https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690032.html |
+| 고려대학교 | TV조선     | 동국대 강추위에도 "대법원장 탄핵 규탄" 학생총회…                | 2026-12-26 10:58 | https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690032.html |
+| 연세대학교 | NEWS-S   | 與, 대학생과 소통 시도·'曺탄핵' 여론전 강화…'철회론'엔 선 그어      | 2026-12-26 10:56 | https://news-s.kr/view.html?id=L26122610475168a1                           |
+| 고려대학교 | NEWS-S   | 與, 대학생과 소통 시도·'曺탄핵' 여론전 강화…'철회론'엔 선 그어      | 2026-12-26 10:56 | https://news-s.kr/view.html?id=L26122610475168a1                           |
+| 서울대학교 | NEWS-S   | 與, 대학생과 소통 시도·'曺탄핵' 여론전 강화…'철회론'엔 선 그어      | 2026-12-26 10:56 | https://news-s.kr/view.html?id=L26122610475168a1                           |
+| 서울대학교 | TV조선     | 진중권 "파시즘에 가장 부합하는 건 민주당"                    | 2026-12-26 10:46 | https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690025.html |
+| 서울대학교 | 주간조선     | [세나정] 하태경 "尹계엄·曺탄핵 모두 반대한 학생들, 진짜 민주화 세...  | 2026-12-26 10:43 | https://weekly.chosun.com/news/articleView.html?idxno=60943                |
