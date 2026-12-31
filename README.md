@@ -1,36 +1,36 @@
 # 🎓 대학 주요 뉴스 모니터링
-> **최근 업데이트:** 2026-12-30 12:06:06 (매일 오전 07:53 자동 갱신)  
+> **최근 업데이트:** 2026-12-31 12:11:42 (매일 오전 07:53 자동 갱신)  
 > **수집 대상:** 고려대학교, 연세대학교, 서울대학교
 
-| 대학    | 언론사      | 기사 제목                                              | 발행시각             | 언론사 링크                                                                                                                                           |
-|:------|:---------|:---------------------------------------------------|:-----------------|:-------------------------------------------------------------------------------------------------------------------------------------------------|
-| 고려대학교 | 뉴스엔      | 변우석, 클로즈업도 굴욕 無…블랙 앤 화이트 새 프로필 공개                  | 2026-12-30 12:05 | https://www.newsen.com/news_view.php?uid=202612301147072310                                                                                      |
-| 연세대학교 | 문화일보     | “李대통령, 대학생 문제의식에 답변 달라”                            | 2026-12-30 12:05 | https://www.munhwa.com/article/11642314?ref=naver                                                                                                |
-| 서울대학교 | 문화일보     | “李대통령, 대학생 문제의식에 답변 달라”                            | 2026-12-30 12:05 | https://www.munhwa.com/article/11642314?ref=naver                                                                                                |
-| 고려대학교 | 보건뉴스     | MDPI·대한소아마취학회, SCIE 등재 Q1 저널 JCM·Children 제휴 협약 체결 | 2026-12-30 12:04 | http://www.bokuennews.com/news/article.html?no=289434                                                                                            |
-| 서울대학교 | 의학신문     | 제6기 전문병원 96개소 지정...내년 총 120개소 운영                   | 2026-12-30 12:04 | https://www.bosa.co.kr/news/articleView.html?idxno=3020098                                                                                       |
-| 서울대학교 | 연합뉴스     | 北, 대남 적대 재확인…'국경요새화' 위협에 MDL 충돌우려↑(종합)             | 2026-12-30 12:03 | https://www.yna.co.kr/view/AKR20261230075051504?input=1195m                                                                                      |
-| 연세대학교 | 문화일보     | ‘학력 은폐’ 논란 한준호, 연세대 미래캠에 사과 뜻                      | 2026-12-30 12:02 | https://www.munhwa.com/article/11642287?ref=naver                                                                                                |
-| 연세대학교 | 위키리크스한국  | [인사] 연세대학교 의료원                                     | 2026-12-30 12:02 | https://www.wikileaks-kr.org/news/articleView.html?idxno=197187                                                                                  |
-| 서울대학교 | KMECNEWS | 모닥불에너지, 기후부 에너지창업경연대회서 '스파크업' 수상                   | 2026-12-30 12:02 | https://www.kmecnews.co.kr/news/articleView.html?idxno=53490                                                                                     |
-| 서울대학교 | 문화일보     | “탄핵규탄 청년 목소리에 응답하라”… 대통령 향해 입장표명 촉구                | 2026-12-30 12:02 | https://www.munhwa.com/article/11642288?ref=naver                                                                                                |
-| 연세대학교 | 문화일보     | “탄핵규탄 청년 목소리에 응답하라”… 대통령 향해 입장표명 촉구                | 2026-12-30 12:02 | https://www.munhwa.com/article/11642288?ref=naver                                                                                                |
-| 연세대학교 | YTN      | 장동혁 "대학생들, 정파 아닌 민주주의 위해 일어서...세대교체 물결"            | 2026-12-30 12:01 | https://www.ytn.co.kr/_ln/0101_202612301201188348                                                                                                |
-| 고려대학교 | 스카이데일리   | 曺탄핵 대혼돈 정국…국회 필버 대치에 대학가 65곳 반발                    | 2026-12-30 12:00 | https://m.skyedaily.com/news_view.html?ID=317014                                                                                                 |
-| 고려대학교 | 뉴시스      | 소방서장급 지휘관 교육 4주→6개월로 확대…내년 23명 입교                  | 2026-12-30 12:00 | https://www.newsis.com/view/NISX20261230_0003929196                                                                                              |
-| 연세대학교 | 글로벌에픽    | 백스다임, 자체 플랫폼 원천기술 화장품 원료 공정 응용… 피부과학 브...          | 2026-12-30 12:00 | https://www.globalepic.co.kr/view.php?ud=20261230115813967548439a4874_29                                                                         |
-| 고려대학교 | 뉴스1      | 소방서장급 지휘관 교육 4주→6개월…재난 현장 지휘능력 검증한다                | 2026-12-30 12:00 | https://www.news1.kr/local/moi/6402611                                                                                                           |
-| 서울대학교 | 이코노믹리뷰   | [공정위 파국전선:멈춰 선 네이버·두나무⑦] 오지 않은 미래에 내린 유...         | 2026-12-30 12:00 | https://www.econovill.com/news/articleView.html?idxno=762764                                                                                     |
-| 서울대학교 | 이코노믹리뷰   | [공정위 파국전선:멈춰 선 네이버·두나무⑩] 이해진과 송치형, 같은 꿈...         | 2026-12-30 12:00 | https://www.econovill.com/news/articleView.html?idxno=762775                                                                                     |
-| 서울대학교 | 이코노믹리뷰   | [공정위 파국전선:멈춰 선 네이버·두나무⑫] 공정위가 막고 디지털자산...          | 2026-12-30 12:00 | https://www.econovill.com/news/articleView.html?idxno=762780                                                                                     |
-| 서울대학교 | ONEWS    | 대한적십자사 서울지사, 청소년 기후환경교육 'Saving Earth' 확대 개편       | 2026-12-30 11:58 | https://www.onews.tv/news/articleView.html?idxno=294934                                                                                          |
-| 연세대학교 | 시사저널     | 다리 사이에 휴대전화…경찰, 연세대 편입시험 'AI 커닝' 혐의 20대 구속...      | 2026-12-30 11:58 | https://www.sisajournal.com/news/articleView.html?idxno=399180                                                                                   |
-| 연세대학교 | 아주경제     | [2026 교육계 연말결산] '수시 먹통·AI 커닝·대학가 총궐기'까지…대입...      | 2026-12-30 11:54 | https://www.ajunews.com/view/20261230113848760                                                                                                   |
-| 고려대학교 | 아주경제     | [2026 교육계 연말결산] '수시 먹통·AI 커닝·대학가 총궐기'까지…대입...      | 2026-12-30 11:54 | https://www.ajunews.com/view/20261230113848760                                                                                                   |
-| 서울대학교 | 아주경제     | [2026 교육계 연말결산] '수시 먹통·AI 커닝·대학가 총궐기'까지…대입...      | 2026-12-30 11:54 | https://www.ajunews.com/view/20261230113848760                                                                                                   |
-| 서울대학교 | 전라일보     | 전북교육청 신임 부교육감에 '이강복 교육부 교원교육자치지원관'                 | 2026-12-30 11:54 | http://www.jeollailbo.com/news/articleView.html?idxno=821277                                                                                     |
-| 고려대학교 | 제주매일     | 제주은행, 채수웅 신임 은행장 선임                                | 2026-12-30 11:52 | https://www.jejumaeil.net/news/articleView.html?idxno=408236                                                                                     |
-| 서울대학교 | 오마이뉴스    | '탄핵 규탄'에 남자가 많은 이유? 10대 학생인 제 생각은 이렇습니다            | 2026-12-30 11:51 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298479&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news |
-| 고려대학교 | 오마이뉴스    | '탄핵 규탄'에 남자가 많은 이유? 10대 학생인 제 생각은 이렇습니다            | 2026-12-30 11:51 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298479&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news |
-| 서울대학교 | 오마이뉴스    | 핵전쟁 위기 석 달 전, 쿠바 청년이 미국인에게 가르쳐준 노래                 | 2026-12-30 11:51 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298139&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news |
-| 연세대학교 | 오마이뉴스    | '탄핵 규탄'에 남자가 많은 이유? 10대 학생인 제 생각은 이렇습니다            | 2026-12-30 11:51 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298479&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news |
+| 대학    | 언론사      | 기사 제목                                                   | 발행시각             | 언론사 링크                                                                      |
+|:------|:---------|:--------------------------------------------------------|:-----------------|:----------------------------------------------------------------------------|
+| 서울대학교 | BBS NEWS | [2026 연말결산] 우리 교육은 무엇을 배웠는가                             | 2026-12-31 12:10 | https://news.bbsi.co.kr/news/articleView.html?idxno=4128039                 |
+| 서울대학교 | 데일리안     | 수출입은행, 신임 전무이사에 위찬정 경영기획부문장                             | 2026-12-31 12:10 | https://www.dailian.co.kr/news/view/1734411/?sc=Naver                       |
+| 서울대학교 | 월요신문     | 권영진, 대구 돔구장 유치 불발에 "TK 패싱, 도 넘어"                        | 2026-12-31 12:08 | https://www.wolyo.co.kr/news/articleView.html?idxno=323026                  |
+| 연세대학교 | 메디칼타임즈   | 국립암센터, '국가 폐암검진 권고안 개정 공청회' 성료                          | 2026-12-31 12:06 | https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172826&ref=naverpc |
+| 고려대학교 | 국민일보     | 박성현·팬카페 ‘남달라’, 연말 맞아 동물보호단체에 2500만 원 기부                 | 2026-12-31 12:06 | https://www.kmib.co.kr/article/20261231500510                               |
+| 서울대학교 | ㅍㅍㅅㅅ     | [인사] 한양증권, 김기형 사장 후임에 신훈식 부사장…IB총괄·경영기획...              | 2026-12-31 12:04 | https://www.ppss.kr/news/articleView.html?idxno=329461                      |
+| 연세대학교 | 위키트리     | 한준호가 국민의힘 필리버스터 현장에서 꾸벅꾸벅 조는 모습 (영상)                    | 2026-12-31 12:04 | https://www.wikitree.co.kr/articles/1188003                                 |
+| 서울대학교 | 데일리팜     | 식약처, 평가원장 공석에 국장급 연쇄 인사 촉각                              | 2026-12-31 12:02 | https://www.dailypharm.com/user/news/346308?REFERER=NP                      |
+| 서울대학교 | 전자신문     | 전북도, 서울대 10개 만들기' 전북대 추가 선정에 지역사회 힘 모은다                 | 2026-12-31 12:01 | https://www.etnews.com/20261231000027                                       |
+| 서울대학교 | SR타임스    | [2026 제약 결산] 대표 변경 이어진 제약업계…오너가 신약 개발 전진배...            | 2026-12-31 12:00 | http://www.srtimes.kr/news/articleView.html?idxno=221083                    |
+| 고려대학교 | 내일신문     | 안산시, 국가데이터처와 데이터 기반 행정 협력                               | 2026-12-31 12:00 | https://www.naeil.com/news/read/614304?ref=naver                            |
+| 서울대학교 | 이사이언스    | 삼표그룹 정인욱학술장학재단, 한국 산림녹화 경험 세계로…FAO서 글로...               | 2026-12-31 11:58 | https://www.e-science.co.kr/news/articleView.html?idxno=143593              |
+| 서울대학교 | 월요신문     | 서울대어린이병원, 척수이형성증 환아·가족 위한 1박 2일 캠프 개최                   | 2026-12-31 11:56 | https://www.wolyo.co.kr/news/articleView.html?idxno=323024                  |
+| 고려대학교 | 교수신문     | 자동차ㆍ정유 두 폐자원 동시 재활용, 석유화학 원료 '나프타'로 전환                  | 2026-12-31 11:56 | https://www.kyosu.net/news/articleView.html?idxno=214303                    |
+| 고려대학교 | 이뉴스투데이   | 2027 이민근 안산시장 신년사 "성장의 결실은 시민의 일상으로, 안산의...             | 2026-12-31 11:55 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2510569             |
+| 고려대학교 | 톱스타뉴스    | 박슬기, 변우석과 재회…우체통 MC 인연                                  | 2026-12-31 11:54 | https://www.topstarnews.net/news/articleView.html?idxno=16314913            |
+| 서울대학교 | 머니투데이    | 세브란스부터 삼성서울까지…메디스비, 병원 5곳에 재활로봇 공급                      | 2026-12-31 11:53 | https://www.mt.co.kr/future/2026/12/31/2026123110301615530                  |
+| 연세대학교 | 점프볼      | 옛 동료 김승우와 마주했던 이주영 “내 매치업에게 이긴다는 생각으로...                | 2026-12-31 11:52 | https://m.sports.naver.com/basketball/article/065/0000307138                |
+| 연세대학교 | 메디파나뉴스   | 논문 인용 영향력 인정…원주연세의료원 교수 3명 세계 상위 2%                     | 2026-12-31 11:52 | https://www.medipana.com/news/articleView.html?idxno=425597                 |
+| 고려대학교 | 위키리크스한국  | '조희대 탄핵 규탄' 전국 100여개 대학 학생총회에 10만명 넘어...오늘 공...         | 2026-12-31 11:48 | https://www.wikileaks-kr.org/news/articleView.html?idxno=197266             |
+| 연세대학교 | 메디파나뉴스   | 연세대 용인세브란스병원, 소아 근시 건강강좌 개최(1/12)                       | 2026-12-31 11:48 | https://www.medipana.com/news/articleView.html?idxno=425594                 |
+| 서울대학교 | 이투데이     | 수출입은행 신임 전무이사에 위찬정⋯내부 출신 기획통                            | 2026-12-31 11:46 | https://www.etoday.co.kr/news/view/2667361                                  |
+| 서울대학교 | 로이슈      | 제58대 강태일 신임 부산본부세관장 취임…"2027년 재도약의 원년 삼겠...             | 2026-12-31 11:46 | https://www.lawissue.co.kr/view.php?ud=2026123111381569929a8c8bf58f_12      |
+| 서울대학교 | 브레이크뉴스   | 천성봉 전 경남도민안전본부장, 김해시 부시장 부임                             | 2026-12-31 11:46 | http://www.breaknews.com/1265825                                            |
+| 서울대학교 | 테크M      | "창업자 혁신과 도전에 박수, 현장 목소리 담긴 지원 약속"...송병준 컴...            | 2026-12-31 11:46 | https://www.techm.kr/news/articleView.html?idxno=158818                     |
+| 서울대학교 | 데일리e스포츠  | 컴투스, 서울대 창업동아리 데모데이 후원…청년 창업 지원 확대                      | 2026-12-31 11:46 | http://game.dailyesports.com/view.php?ud=2026123111370324843da15d9d2_26     |
+| 서울대학교 | 비즈니스포스트  | [인사] 충청북도의회, 행정안전부, 전남광주 남구 외                           | 2026-12-31 11:44 | https://www.businesspost.co.kr/BP?command=article_view&num=455676           |
+| 서울대학교 | 베리타스알파   | [단독] [2027정시] SKY 수시이월 288명 '축소'.. 연대(129명) 고대(114명)... | 2026-12-31 11:40 | https://www.veritas-a.com/news/articleView.html?idxno=645728                |
+| 고려대학교 | 베리타스알파   | [단독] [2027정시] SKY 수시이월 288명 '축소'.. 연대(129명) 고대(114명)... | 2026-12-31 11:40 | https://www.veritas-a.com/news/articleView.html?idxno=645728                |
+| 연세대학교 | 베리타스알파   | [단독] [2027정시] SKY 수시이월 288명 '축소'.. 연대(129명) 고대(114명)... | 2026-12-31 11:40 | https://www.veritas-a.com/news/articleView.html?idxno=645728                |
